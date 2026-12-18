@@ -1,0 +1,73 @@
+# @Strat, "Second blockless"
+# @Checkpoint, Old Trail
+# @Room, c-09
+# @Tags, blockless, skip, pause
+# @Credit, nero_x2, profnyan
+# @Date, 2021-01-21
+
+console load 4 7900 -3360
+   1
+  36
+
+#lvl_c-06
+  11,U,X
+  40
+
+#lvl_c-09
+***S
+   3,R,J,G
+   8,R
+  12,R,Z
+   2,R,J
+   8,R
+  21,R,J
+   3,R,K,G
+  13,R,Z
+
+# @Text, until you touch the wall, for=20, at=player
+  17,R,J
+
+# @Speed, 0.5
+# @Check, last 2f of extension, side=below
+# range: 13..14
+  13,R,Z
+
+# @Pause, 1
+# until: DashCD < 1
+   1,R,J
+
+   4,R,D,X
+
+# @ Speed, 1
+# until: X > 8339
+  20,R,D,X
+
+# @Speed, 0.25
+# @Check, 2f jump window, lead=15, side=below
+# @Text, 2f jump tap, for=7, at=player
+
+# range: 1..2
+   1,R,D
+
+# @Pause, 1
+   2,R,J
+
+   5,R
+# @Speed, 1
+
+# until: WallR
+  12,R
+
+   5,R,J,G
+# until: WallR
+  35,R,J,G
+
+  11,R,K,G
+  11,R,J,G
+  10,K
+  16,U,X
+  12,R,J
+  12,R,K
+   8,R,J,G
+
+#0:05.049(297)

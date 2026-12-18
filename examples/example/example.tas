@@ -1,0 +1,39 @@
+# @Strat, example strat
+# @Checkpoint, Start
+# @Category, Any%
+# @Room, 1
+# @Tags
+# @Credit, wonder
+# @Date, 2026-12-18
+# @Note, annotations tutorial
+
+console load 1
+   1
+  88
+
+# @Section, basic annotation usage tutorial
+# @Marker, 275, 47, "don't go in here", side=below
+
+#lvl_1
+***S
+
+# @Text, don't go overboard with the time controls - the viewer can control playback themselves, at=bottom, for=30
+
+# @Speed, 0.2
+# @Text, early extension is fast, at=player, for=line
+  10,R,X
+# @Speed, 1
+   8,R,J
+   8,R,K,G
+  13,R,U,X
+
+# @Text, jump the right amount :), at=player, for=10
+   3,R,J,G
+   7,R
+  14,R,X
+
+# @Zone, 243, 37, 260, 53, updash, for=28
+  18,R,J
+
+  15,U,X
+   5,L,J
