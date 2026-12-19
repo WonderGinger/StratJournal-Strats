@@ -1,0 +1,22 @@
+# Pushing a tag like v0.1.0 publishes a release with strats.zip, which Strat Journal's
+# Fetch Strats downloads. The zip holds manifest.json and strats/ at its top level.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip the strats
+        run: zip -r -X strats.zip manifest.json strats
+      - name: Publish the release
+        run: gh release create "$GITHUB_REF_NAME" strats.zip --title "$GITHUB_REF_NAME" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
