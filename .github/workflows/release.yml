@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Zip the strats
-        run: zip -r -X strats.zip manifest.json strats
+        run: zip -r -X strats.zip LICENSE manifest.json strats
       - name: Publish the release
         run: gh release create "$GITHUB_REF_NAME" strats.zip --title "$GITHUB_REF_NAME" --generate-notes
         env:
