@@ -2,7 +2,7 @@
 # @Checkpoint, Start
 # @Category, Any%
 # @Room, 1
-# @Tags
+# @Tags, example, tutorial, annotation
 # @Credit, wonder
 # @Date, 2026-12-18
 # @Note, annotations tutorial
@@ -17,12 +17,14 @@ console load 1
 #lvl_1
 ***S
 
-# @Text, don't go overboard with the time controls - the viewer can control playback themselves, at=bottom, for=30
+# @Text, don't go overboard with the time controls\nthe viewer can control playback themselves, at=bottom
 
 # @Speed, 0.2
 # @Text, early extension is fast, at=player, for=line
   10,R,X
 # @Speed, 1
+
+# @Text, text can be placed anywhere \nrelative to the player, at=player, side=below, x=-2, y=2
    8,R,J
    8,R,K,G
   13,R,U,X

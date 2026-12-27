@@ -1,0 +1,44 @@
+# @Strat, "left side"
+# @Checkpoint, Chasm
+# @Room, 12a
+# @Tags, corner kick
+
+console load 1 3725.62500619888 -2712
+   1
+  36
+
+#lvl_12
+   8,R,J
+  13,R,Z
+  11,R,J
+  40
+
+#lvl_12a
+   2,R
+***
+  19
+
+# @Text, "2 jump buttons", at=player, side=right
+   4,L
+  12,L,J,G
+  12,L,K,G
+  12,L,J,G
+
+# @Zone, 3882, -2939, 3899, -2923, upright dash\nthen go neutral, for=120, side=below
+  12,L,K,G
+   3,J
+  16,L,J
+# @Speed 0.3
+# @Text, buffer left wallkick, at=player, side=right, for=10, lead=8
+  10,L,K
+
+# range: 6..9
+   7,R
+# @Marker, 3919, -2960, "neutral", side=left
+# until: WallL
+# timeout: 18
+  15,R,U,X
+# @Speed 1
+   9,J
+# fail: X > 3938
+  10
