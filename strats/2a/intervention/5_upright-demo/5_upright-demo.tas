@@ -1,0 +1,31 @@
+# @Strat, "upright demo"
+# @Checkpoint, Intervention
+# @Room, 5
+
+console load 2 356 -676
+   1
+console giveberry
+   1
+console p_dreamdash true
+  35
+
+  10,U,X
+  40
+***
+# small\nclimbjump
+# time after transition is the sum of the two below
+# @Marker, 355, -720, "small\nclimbjump",
+   2,R,J,G
+# @Check, max\njump, until=end
+# @Zone, 377, -731, 392, -720
+# range: 18..23
+  21,R
+# @Check, demo, until=end
+# @Zone, 411, -759, 423, -745
+# range: 15..24
+  19,R,J
+  15,R,U,Z
+   8,R,U
+# until: X >= 481
+# fail: Y>-760
+   1,R
