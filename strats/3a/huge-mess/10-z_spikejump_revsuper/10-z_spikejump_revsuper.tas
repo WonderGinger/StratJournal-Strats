@@ -1,0 +1,23 @@
+# @Strat, chests cornerkick
+# @Checkpoint, Huge Mess
+# @Room, 10-z
+# @Tags, spikejump
+# @Note, Reverse super setup
+console load 3 5316 592
+
+  36
+#11-z
+# @Text, Reverse super\nhold 1st jump, at=player, until=10-z
+  10
+  13,R,X
+   4,L,J
+  40
+# @Text, Go neutral\non transition, x=142, y=140, lead=35, until=end
+#10-z
+   9,J
+# @Text, Buffer \n 2nd jump, x=100, y=100, lead=5, until=end
+  20,K
+  15,U,X
+  20,R,G
+
+#0:01.938(114)
