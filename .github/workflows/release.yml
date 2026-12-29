@@ -1,5 +1,5 @@
-# Pushing a tag like v0.1.0 publishes a release with strats.zip, which Strat Journal's
-# Fetch Strats downloads. The zip holds manifest.json and strats/ at its top level.
+# Pushing a tag publishes a release with strats.zip, 
+# which the Strat Journal mod will be able to fetch in-game
 name: Release
 
 on:
@@ -13,7 +13,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Zip the strats
         run: zip -r -X strats.zip LICENSE manifest.json strats
       - name: Publish the release

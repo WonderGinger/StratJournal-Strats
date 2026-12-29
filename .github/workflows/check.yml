@@ -1,0 +1,30 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read minVersion
+        id: manifest
+        run: |
+          version=$(jq -er .minVersion manifest.json)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          repository: WonderGinger/StratJournal
+          ref: v${{ steps.manifest.outputs.version }}
+          path: mod
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 8.0.x
+      - name: Check the strats
+        run: dotnet run --project mod/Checker -c Release -- .
