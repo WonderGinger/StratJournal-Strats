@@ -1,0 +1,51 @@
+# @Strat, lake skip (jump release)
+# @Room, 00
+# @Checkpoint, Lake
+# @Category, Any%
+
+console load 6 -23.844400838018 -2209.88666769862 0 -9.999851
+   1
+  36
+
+#lvl_start
+   1,S
+   2,D,J
+  16
+#lvl_00
+  20
+
+  15,U,X
+  15,L,U,C
+  15,L,U,X
+***S
+  15,L,U,C
+# @Marker, -1217, -393, move all the way\ninto the corner, side=left
+  15,L,U,X
+   3,L
+  12,L,J,G
+  12,L,K,G
+
+   3,L,G
+   3,R,G
+
+  12,R,J,G
+
+# @Zone, -1192, -423, -1174, -401, jump release, lead=60
+   3,R,J
+
+# until: X > -1164
+  14,R
+
+# range: 0..2
+   0,R
+
+  10,U,X
+
+# until: WallL
+   4
+
+   2,L,J
+
+# until: WallL
+# fail: Y > -420
+  31,L,J
