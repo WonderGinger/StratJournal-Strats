@@ -1,0 +1,41 @@
+# @Strat, corner kick
+# @Room, b-08
+# @Checkpoint, Central Chamber
+# @Category, Any%
+# @Tags, skip, spikejump
+
+console hard 5 2311.18045730889 -736
+   1
+  36
+
+#lvl_b-08
+   4,J
+  15,L,X
+  15,R,C
+***S
+  32,L,D
+# @Text, align with wall, at=player, for=30, side=left
+  11,L,D,X
+   4,L,J
+
+# @Speed, 0.5
+  15,D,X
+
+# @Text, "downleft dash, neutral\nto set up position", at=player, for=30, lead=5
+  15,L,D,C
+   6
+
+# @Marker, 2272, -669, "max height\ngrab the wall for easy timing", for=50, side=right
+  10,J
+
+# @Speed, 0.25
+  10,R,J
+
+# @Text, stay neutral \nafter the wall kick, at=player, for=30, side=below
+  10,R,K
+
+  18,J
+# @Speed, 1
+
+  15,U,X
+  14,L
