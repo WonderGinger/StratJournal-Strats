@@ -1,0 +1,48 @@
+# @Strat, ultra
+# @Room, 00-a
+# @Checkpoint, Start
+
+console load 3 1647.2918664813 24
+   1
+  36
+
+#lvl_0x-a
+   1,X
+   1,S
+   2,D,J
+  33
+
+   8,R,D,X
+   5,R,J
+  10,R
+
+***S
+# @Section, transition hyper
+# @Text, transition hyper, at=player
+  12,R,D,X
+  40
+
+#lvl_00-a
+
+# @Section, super
+# @Zone, 1847, -25, 1865, -8
+   9,R,J
+
+# 23-30
+  27,R,K,G
+
+  13,R,X
+
+# @Marker, 1984, -23, don't jump too early, side=below
+  16,R,J
+
+# @Section, ultra
+  12,R,D,X
+   3,R,J
+
+# @Text, hold downright to crouch\nunder the dust bunny, at=player, for=25, side=below
+  15,R,D,X
+
+   8,R,D
+  22,R,D,J
+  15,R,D
