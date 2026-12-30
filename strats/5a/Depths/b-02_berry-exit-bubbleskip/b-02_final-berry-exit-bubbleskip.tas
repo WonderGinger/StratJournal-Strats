@@ -1,0 +1,20 @@
+# @Strat, final berry exit bubbleskip
+# @Checkpoint, Depths
+# @Category, ARB
+# @Room, b-02
+# @Credit, ruyunata, yujene (?)
+
+console load 5 b-05
+  50
+
+# until: Transition
+   6,L,X
+  40
+# @Speed, 0.25
+# range: 11..21
+# @Text, buffer neutral super, x=120, y=0, for=25
+  16,J
+# @Zone, 4097, -492, 4121, -459, label="press downleft", lead=10, until=end
+# fail: StBoost
+# until: Y > -370
+  35,L,D,J
