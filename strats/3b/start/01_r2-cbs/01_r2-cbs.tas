@@ -1,0 +1,37 @@
+# @Strat, r2 cbs
+# @Checkpoint, Start
+# @Category, Heart
+# @Room, 01
+
+console hard 3 262 112
+  36
+# range: 0..25
+invoke Player.MoveH 0
+   1
+   1,R,D
+***
+# @Speed, 0.5
+  15
+# @Zone, 258, 100, 290, 111, label=hyper zone
+  15
+# @Speed, 1
+#start
+   5,R,Z
+# until: Transition
+   6,R,J
+  40
+
+#lvl_01
+# until: WallR
+   8,R,J
+# range: 12..20
+  17,R,K,G
+# @Marker, 404, 76, background pillar\nfor upright cue, side=below, lead=10
+#upright
+# until: WallR
+  12,R,U,X
+  12,R,K,G
+# @Text, good or bad cb both work\nbut requires reaction, at=player
+  30,R,K
+# fail: X < 540
+   1,R

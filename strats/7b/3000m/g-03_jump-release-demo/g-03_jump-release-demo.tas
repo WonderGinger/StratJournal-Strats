@@ -1,0 +1,46 @@
+# @Strat, heart room jump release demo
+# @Checkpoint, 3000m
+# @Category, Heart
+# @Room, g-03
+# @Tags, jump release
+# @Credit, kwan
+# @Date, 2025-03-22
+
+console hard 7 14313 -16920
+   1
+
+#Start
+  36
+  15,U,X
+ 186
+   1,S
+   1,D,J
+ 135
+
+***
+  79
+# @Text, buffer out NoControl, at=player, lead=30, for=10
+# range: 0..2
+   0
+# @Marker, 14306, -17613, double updash above here, side=right, lead=15
+# range: 23..33
+  26,J
+  15,U,X
+  15,U,C
+   2,L
+# @Speed, 0.5
+# @Text, at=player, 2 buffered jumps, for=30
+# until: OnGround
+  17
+  32,J
+# @Marker, 14286, -17744, 6f jump release, side=right, lead=15
+  12,L,K
+   4
+# range: 0..5
+   3
+# @Speed, 1
+  15,L,Z
+   7,L
+  15,L,Z
+   5,L
+  30
