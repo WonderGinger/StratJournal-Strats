@@ -1,0 +1,36 @@
+# @Strat, berry exit, wave cb version
+# @Checkpoint, Into the Core
+# @Category, ARB
+# @Room, b-00
+# @Tags, ice skip
+# @Credit, kwan
+# @Date, 2024-04-15
+
+console load 9 2661.83 -840
+  37
+
+#Start
+# until: X>2684
+  18,R
+# @Zone, 2686, -852, 2699, -841, label=ideal jump zone, lead=20
+# range: 4..7
+   5,R
+# until: Transition
+  13,R,J
+  40,R,J
+
+# until: OnGround
+  12,R,D,X
+# until: WallR
+# @Text, 2 quick ones, x=-80, y=145
+# fail: SpeedX < 1
+   6,R,J,G
+# range: 22..28
+  25,R,K,G
+   0,K,G
+# @Text, updemo the first, at=player
+  15,U,Z
+# range: 7..15
+  10,R
+  15,U,X
+  40,R,G

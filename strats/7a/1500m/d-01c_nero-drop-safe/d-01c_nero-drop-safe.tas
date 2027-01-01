@@ -1,0 +1,67 @@
+# @Strat, nero drop
+# @Checkpoint, 1500 M
+# @Category, ARB
+# @Tags, nero, deathplane
+# @Credit, nero_x2
+# @Date, 2020-07-26
+# @Room, d-01c
+# @Note, Safe version
+
+console load 7 10512.6944622993 -7400 75.83347 0
+   1
+  36
+   4,R,Z
+   6,R,J
+  40
+
+  18,R,D
+***S
+#lvl_d-01b
+  13,D,X
+  40
+
+#lvl_d-01c
+  12,R,D,X
+   5,R,J
+  12,R
+  11,R,D,X
+   7,R,J
+
+  15,R,D,X
+# @Marker, 10800, -7289, lineup with\nand face towards\nthe wall, for=50
+  15,L,C
+# @Text, release everything, at=player, lead=5, for=20
+  23
+# @Speed, 0.25
+# @Text, buffered pair of neutral dashes, at=player, for=45
+  15,X
+  15,C
+  17
+# @Speed, 0.25
+# @Text, instant hyper and hold jump+left, at=player, for=30
+# range: 0..6
+   3
+   4,L,D,X
+  30,L,J,G
+# @Text, wait to settle, at=player, for=15
+  15,L,G
+# @Text, (redirect+1f) downleft, at=player, for=15
+# range:0..2
+   0,L,D,G
+  15,L,D,X,G
+# @Text, wait to settle, at=player, for=15
+  15,G
+# @Text, hold right and fall, at=player, for=25
+   5,R,G
+  18,R
+# @Speed, 1
+  40
+#lvl_d-01d
+# @Text, buffer downdash, x=-50, y=0, lead=5
+  15,D,X
+  10,R
+# @Text, 12f jump, at=player, for=30, lead=10
+  12,R,J
+   6,L
+# @Speed, 1
+  80,L,G

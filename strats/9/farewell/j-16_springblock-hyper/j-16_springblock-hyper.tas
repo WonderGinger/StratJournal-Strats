@@ -1,0 +1,32 @@
+# @Strat, springblock hyper
+# @Checkpoint, Farewell
+# @Category, Farewell
+# @Room, j-16
+
+console load 10 80956 -11218
+  37
+
+   2,R,D
+# until: Y > -10891
+***
+  89,D
+# @Speed 0.3
+# until: JumpTimer == 11
+# @Text, demo, at=player, for=13
+  13,L,U,Z
+# until: X < 80853.5
+# @Text, go neutral on spring hit, at=player, for=30
+  25
+# range: 0..6
+   3
+# until: OnGround
+# fail: SpeedX < -200
+  17,D,X
+   4,L,D,C
+# range: 10..20
+  13,L,D,J
+# @Zone, 80777, -10938, 80799, -10920, label=release jump, lead=10, until=end
+   3,L,D,G
+# @Text, keep holding downleft+grab, at=player
+# until: OnGround | StClimb
+  31,L,D,G

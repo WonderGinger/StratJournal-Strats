@@ -1,0 +1,57 @@
+# @Strat, mm2 1st seeker bop, 2bhop variation
+# @Checkpoint, Mix Master
+# @Category, Any%
+# @Room, d-01
+# @Note, Framechecker data is nominal and depends on a lot of factors. Critical visual cues are highlighted
+#
+#lvl_c-04
+console hard 5 5900 -226
+  37
+   1,R
+  13,U,X
+  40
+
+#lvl_d-00
+  18,R,J
+  15,R,X
+   5,R
+***
+   4,R,D,X
+   4,R,J,G
+# until: X>6075
+  25,R,G
+# range: 0..4
+   2,R,G
+# @Zone, 6073, -342, 6099, -285, label = throw Theo here, lead = 5, until = end
+   0,R
+  30
+# range: 11..14
+  13,R,D,X
+   2,R,J
+# until: StPickup
+  15,R,D,X,G
+# until: StNormal
+   6,R,G
+   3,R,J,G
+# until: Transition
+   7,R,G
+# transition
+  40
+
+# @Speed, 0.1
+#lvl_d-01
+# until: X>6320
+# @Zone, 6322, -292, 6352, -281, label = wait to jump until past the door\nslide if needed\nsmall jump, until=end
+  12,R,G
+# range: 1..5
+   3,R,G
+# range: 1..6
+   3,R,J,G
+# until: OnGround
+# @Speed, 1
+  15,R,G
+# until: Freeze>1
+  40,R,J,G
+# fail: SpeedX < 100 & X < 6516
+# until: X>6516 & Y<-325
+   5,R,J,G

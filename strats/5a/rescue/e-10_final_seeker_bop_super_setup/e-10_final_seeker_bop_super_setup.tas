@@ -1,0 +1,29 @@
+# @Strat, final seeker bop, super setup
+# @Checkpoint, Rescue
+# @Room, e-10
+
+console load 5 e-10
+   1
+  36
+
+   5,R,J,G
+  27,R,G
+  12,R,J,G
+# range: 9..19
+  14,R,G
+# @Zone, 7996, 1286, 8012, 1322, label = throw theo from\nbehind the barrier\nthen instant super
+  15,G
+  30
+   4,R,X
+  49,R,J,G
+# until: Freeze>1
+  14,R,K,G
+  29,R,K,G
+  25,R,G
+  10,R
+   4
+   4,R,D,X
+  50,R,J,G
+   1,R,K,G
+  19,K,G
+  50

@@ -1,0 +1,51 @@
+# @Strat, jump release setup
+# @Checkpoint, Start
+# @Category, Heart
+# @Credit, kwan
+# @Date, 2025-06-05
+# @Room, 04
+
+console hard 3 1886.087 96
+  36
+  15
+# @Marker, 1878, 92, don't start  from\ntoo far away
+  30
+
+#lvl_03
+# until: Transition
+   9,R,X
+  40
+
+# @Speed, 0.5
+#lvl_04
+# @Text, hold left\nuntil wallkick, lead=10, for=15, at=player
+# until: WallL
+  15,L
+  11,L,J
+# @Marker, 1940, 26, ForceMove until here, lead=15
+# until: WallR
+  16,R,J,G
+# @Text, vibecheck good/bad\ncb speed, at=player, for=20
+  30,R,K,G
+# @Text, fastfall, at=player, lead=10, for=13
+# until: StClimb
+  13,R,D,K,G
+# range: 11..23
+  12,R,D,J,G
+# @Zone, 2032, -18, 2051, -2, label=release jump under\nthe chandelier, lead=10
+# until: WallR
+  11,R,G
+   5,R,K,G
+# until: X>2066
+   6,R
+# @Speed, 1
+# until: WallL
+  14,L
+  11,L,J
+  12,R,J
+  10,R
+  15,R,X
+   7,R
+# until: OnGround
+  39,D
+  15
